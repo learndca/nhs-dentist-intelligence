@@ -1,0 +1,14 @@
+{
+  "aborted": false,
+  "bytes_deduped": 0,
+  "bytes_new": 42408232,
+  "complete": true,
+  "day": "2026-12-09",
+  "duration_seconds": 6996.3,
+  "error_sample": [],
+  "finished_at": "2026-12-09T17:52:18.113145+00:00",
+  "records_failed": 0,
+  "records_ok": 6410,
+  "route": "nhsuk-html",
+  "started_at": "2026-12-09T15:55:41.833502+00:00"
+}
